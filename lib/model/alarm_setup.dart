@@ -1,0 +1,3 @@
+class AlarmSetup {
+  AlarmSetup();
+}
