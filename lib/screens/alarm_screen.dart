@@ -1,5 +1,5 @@
 import 'dart:async';
-import 'package:alarm_app/screens/set_alarm_screen.dart';
+import 'package:remindr/screens/set_alarm_screen.dart';
 import 'package:flutter/material.dart';
 
 class AlarmScreen extends StatefulWidget {

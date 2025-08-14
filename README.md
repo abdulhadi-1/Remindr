@@ -1,4 +1,5 @@
-# alarm_app
+<<<<<<< HEAD
+# Remindr
 
 A new Flutter project.
 
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Remindr
+>>>>>>> d56693ae72f5172206aa1913406782cb6add0e36
