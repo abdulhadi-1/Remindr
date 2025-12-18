@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:remindr/model/alarm_setup.dart';
 
 class SetAlarmScreen extends StatefulWidget {
   const SetAlarmScreen({super.key});
@@ -34,6 +35,8 @@ class _SetAlarmScreenState extends State<SetAlarmScreen> {
 
   @override
   Widget build(BuildContext context) {
+    //final alarm = AlarmSetup(id: DateTime.now().microsecondsSinceEpoch, dateTime: dateTime, lable: lable, assetAudioPath: assetAudioPath, loopAudio: loopAudio, vibrate: vibrate, rintTonePath: rintTonePath, isActive: isActive)
+
     return Scaffold(
       backgroundColor: Color.fromARGB(255, 57, 62, 70),
       appBar: AppBar(
@@ -188,7 +191,9 @@ class _SetAlarmScreenState extends State<SetAlarmScreen> {
 
                 const SizedBox(width: 220),
                 IconButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    /*alarm;*/
+                  },
                   icon: Icon(Icons.check),
                   color: Theme.of(context).colorScheme.surface,
                   iconSize: 50,
